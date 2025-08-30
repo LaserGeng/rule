@@ -1,0 +1,11 @@
+# NAME: DeepL
+# UPDATED: 2025-08-30 09:17:33
+# DOMAIN-SUFFIX: 3
+# TOTAL: 7
+DOMAIN-SUFFIX,deepl.com
+DOMAIN-SUFFIX,deeplcdn.com
+DOMAIN-SUFFIX,deepl.io
+DOMAIN,api.deepl.com
+DOMAIN,api.deepl.io
+DOMAIN,www2.deepl.com
+DOMAIN,www3.deepl.com
